@@ -1,0 +1,9 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inven_tree_button_plugin"
+version = "1.0.0"
+description = "Simple plugin adding a button on part page"
+authors = [{name = "Twoje imię"}]
